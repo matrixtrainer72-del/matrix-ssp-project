@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- STEP 1: Change the page title below to your own name -->
+  <title>My Starter Website</title>
+
+  <!-- STEP 6: Temporarily comment out this link tag to see raw HTML, then undo it -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- STEP 10: Navbar uses Flexbox (change justify-content in style.css) -->
+  <header class="navbar">
+    <div class="logo">BrightTech</div>
+    <nav>
+      <!-- STEP 4: Add one new <li> item to this navigation list -->
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <!-- STEP 3: Change this <h1> to your brand name and bold one word in <p> using <strong> -->
+      <h1>Welcome to BrightTech Studio</h1>
+      <p>We create simple, fast, and modern websites for growing local businesses.</p>
+      
+      <!-- STEP 14: Clicking this button triggers a JavaScript event in script.js -->
+      <button id="action-btn" class="btn">Explore Our Work</button>
+      <p id="status-msg" class="status-msg"></p>
+    </div>
+
+    <div class="hero-image">
+      <!-- STEP 2 & STEP 4: Spot the attributes (src, alt) and swap the src link to a new image -->
+      <img src="https://placehold.co/500x300/1e3a8a/ffffff?text=Starter+Hero+Image" alt="BrightTech Studio Banner" />
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="section">
+    <h2>Our Core Services</h2>
+    <p id="offer-banner" class="offer-banner"></p>
+
+    <div class="card-grid">
+      <!-- STEP 9: Adjust padding and margin-bottom of .card in style.css -->
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>Clean layouts that look great on both laptops and mobile phones.</p>
+      </div>
+      <div class="card">
+        <h3>Digital Marketing</h3>
+        <p>Reach more local customers through search and social media.</p>
+      </div>
+      <div class="card">
+        <h3>AI Automation</h3>
+        <p>Save hours every week using smart AI tools and workflows.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 17 & 18: Paste your AI-generated FAQ Accordion or Testimonial Card inside this section -->
+  <section id="ai-zone" class="section ai-zone">
+    <h2>Featured Highlights</h2>
+    <p><em>(Paste your AI-generated section here in Module 4!)</em></p>
+  </section>
+
+  <!-- CONTACT FORM SECTION -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contact-form" class="contact-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <!-- STEP 5: Add one new field here (e.g., Phone Number input or City dropdown) -->
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="3" placeholder="How can we help you?"></textarea>
+
+      <!-- STEP 15: Form validation error appears here -->
+      <p id="form-error" class="form-error"></p>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <!-- STEP 2: Spot the opening tag, href attribute, and closing tag -->
+    <p>Built during Matrix Smart Skills Pro &bull; <a href="https://example.com" target="_blank">Visit Resource</a></p>
+  </footer>
+
+  <!-- JavaScript file linked at the bottom of body -->
+  <script src="script.js"></script>
+</body>
+</html>
